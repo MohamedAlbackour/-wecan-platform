@@ -3,76 +3,119 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WE CAN | نقدر</title>
+<title>WE CAN | Believe. Learn. Trade.</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#07111d;color:#fff;font-family:Arial,sans-serif}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #203044}
-.logo{font-size:30px;font-weight:bold;color:#20d69a;letter-spacing:2px}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{text-align:center;padding:100px 20px 90px;background:linear-gradient(140deg,#0b2030,#07111d)}
-.hero h1{font-size:48px;margin:0 0 15px}
-.hero h1 span{color:#20d69a}
-.hero p{color:#b6c4d1;font-size:19px;line-height:1.8}
-.btn{display:inline-block;background:#20d69a;color:#07111d;padding:15px 30px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:20px}
-section{padding:55px 8%;text-align:center}
-section h2{font-size:30px}
-.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-.card{background:#102234;border:1px solid #24394c;padding:28px;border-radius:12px;flex:1;min-width:220px;max-width:320px}
-.card h3{color:#20d69a}
-.card p{color:#b6c4d1;line-height:1.8}
-footer{text-align:center;padding:30px;color:#8495a5;border-top:1px solid #203044;font-size:13px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#07111f;color:#f4f7fb;line-height:1.8}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#0b1929;border-bottom:1px solid #1d3045;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;font-weight:bold;color:#22c982;letter-spacing:2px}
+.logo span{color:#fff}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#d4deea;text-decoration:none;font-size:14px}
+nav a:hover{color:#22c982}
+.hero{padding:85px 8%;text-align:center;background:linear-gradient(135deg,#0b2033,#07111f)}
+.tag{color:#22c982;font-size:14px;letter-spacing:2px}
+h1{font-size:45px;margin:15px 0}
+h1 span{color:#22c982}
+.hero p{color:#b6c5d5;max-width:650px;margin:0 auto 28px}
+.button{display:inline-block;background:#22c982;color:#06131d;padding:12px 27px;border-radius:7px;text-decoration:none;font-weight:bold}
+section{padding:60px 8%}
+.section-title{text-align:center;font-size:28px;margin-bottom:12px}
+.section-desc{text-align:center;color:#9eafc2;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#102238;border:1px solid #203950;border-radius:12px;padding:25px}
+.card .icon{font-size:30px}
+.card h3{color:#22c982;margin:12px 0}
+.card p{color:#b6c5d5;font-size:14px}
+.market{background:#0b1929}
+.market-box{background:#102238;border:1px solid #203950;padding:20px;border-radius:10px;text-align:center}
+.market-box h3{color:#22c982}
+.market-box p{color:#b6c5d5;font-size:14px}
+.cta{text-align:center;background:linear-gradient(135deg,#103b36,#0b1929)}
+footer{text-align:center;padding:30px 8%;background:#050c15;color:#8293a7;font-size:13px}
+footer strong{color:#22c982}
+@media(max-width:600px){
+h1{font-size:34px}
+header{justify-content:center}
+nav{justify-content:center;gap:13px}
+.hero{padding:65px 6%}
+section{padding:45px 6%}
+}
 </style>
 </head>
 <body>
+
 <header>
-<div class="logo">WE CAN</div>
-<nav>
-<a href="#about">من نحن</a>
-<a href="#learn">التعلّم</a>
-<a href="#markets">الأسواق</a>
-</nav>
+  <div class="logo">WE <span>CAN</span></div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#learn">التعليم</a>
+    <a href="#markets">الأسواق</a>
+    <a href="#about">من نحن</a>
+  </nav>
 </header>
 
-<div class="hero">
-<h1>نقدر <span>WE CAN</span></h1>
-<p>رحلتك نحو فهم الأسواق المالية تبدأ من هنا.<br>
-تعلّم، تابع الأسواق، وطوّر معرفتك.</p>
-<a class="btn" href="#learn">ابدأ رحلتك</a>
-</div>
-
-<section id="about">
-<h2>مرحباً بك في WE CAN</h2>
-<p>منصتك للتعلّم المالي واكتشاف عالم التداول بخطوات مدروسة.</p>
+<main>
+<section class="hero" id="home">
+  <div class="tag">BELIEVE. LEARN. TRADE.</div>
+  <h1>رحلتك إلى عالم <span>التداول</span> تبدأ هنا</h1>
+  <p>تعلّم أساسيات الأسواق المالية، وافهم أدوات التداول، وطوّر معرفتك خطوة بخطوة. المعرفة أول طريق النجاح.</p>
+  <a class="button" href="#learn">ابدأ التعلّم الآن</a>
 </section>
 
 <section id="learn">
-<h2>تعلّم معنا</h2>
-<div class="cards">
-<div class="card">
-<h3>أساسيات التداول</h3>
-<p>تعرّف على الأسواق المالية وكيفية عملها.</p>
-</div>
-<div class="card">
-<h3>التحليل الفني</h3>
-<p>تعلّم قراءة الرسوم البيانية وفهم حركة الأسعار.</p>
-</div>
-<div class="card">
-<h3>إدارة المخاطر</h3>
-<p>افهم المخاطر وكيفية التعامل معها.</p>
-</div>
-</div>
+  <h2 class="section-title">أكاديمية WE CAN</h2>
+  <p class="section-desc">تعلّم بأسلوب مبسّط، من الأساسيات إلى المفاهيم المتقدمة.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">📘</div>
+      <h3>أساسيات التداول</h3>
+      <p>تعرّف على الأسواق المالية، وكيف تعمل عمليات البيع والشراء.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📊</div>
+      <h3>التحليل الفني</h3>
+      <p>تعلّم قراءة الرسوم البيانية وفهم الاتجاهات والمؤشرات.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>التحليل الأساسي</h3>
+      <p>افهم تأثير الأخبار والاقتصاد والبيانات المالية على الأسواق.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>إدارة المخاطر</h3>
+      <p>تعرّف على المخاطر وكيفية التعامل معها وحماية رأس المال.</p>
+    </div>
+  </div>
 </section>
 
-<section id="markets">
-<h2>الأسواق المالية</h2>
-<p>تابع العملات والذهب والمؤشرات وتعرّف على عالم الأسواق.</p>
+<section class="market" id="markets">
+  <h2 class="section-title">الأسواق المالية</h2>
+  <p class="section-desc">اكتشف أهم الأسواق والأصول المالية.</p>
+  <div class="cards">
+    <div class="market-box"><h3>💱 الفوركس</h3><p>سوق تداول العملات الأجنبية.</p></div>
+    <div class="market-box"><h3>🥇 الذهب</h3><p>تعرّف على سوق المعادن الثمينة.</p></div>
+    <div class="market-box"><h3>₿ العملات الرقمية</h3><p>اكتشف عالم الأصول الرقمية.</p></div>
+    <div class="market-box"><h3>📈 الأسهم</h3><p>تعرّف على أسواق الأسهم والشركات.</p></div>
+  </div>
 </section>
+
+<section id="about">
+  <h2 class="section-title">عن WE CAN</h2>
+  <p class="section-desc">نؤمن أن المعرفة هي نقطة البداية، وأن التعلّم المستمر يصنع الفرق.</p>
+  <div class="cta card">
+    <h2 style="color:#22c982">Believe. Learn. Trade.</h2>
+    <p>آمن بقدرتك، تعلّم باستمرار، وافهم الأسواق قبل اتخاذ قراراتك.</p>
+  </div>
+</section>
+</main>
 
 <footer>
-WE CAN © 2026 | Believe. Learn. Trade.
-<br><br>
-التداول ينطوي على مخاطر مالية، والمحتوى هنا تعليمي وليس توصية استثمارية.
+  <strong>WE CAN</strong> — Believe. Learn. Trade.<br>
+  © 2026 WE CAN. جميع الحقوق محفوظة.<br><br>
+  المحتوى تعليمي وتثقيفي فقط، ولا يُعد توصية استثمارية أو ضماناً للأرباح. التداول ينطوي على مخاطر وقد يؤدي إلى خسارة رأس المال.
 </footer>
+
 </body>
 </html>
